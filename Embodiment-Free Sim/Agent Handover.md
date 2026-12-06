@@ -31,6 +31,7 @@ Entry point for an agent picking up [[Embodiment-Free Sim]]. Read this, then [[S
 | Evaluation | `~/RoboTUM/out/eval/*.json` (+ mp4s), ablation `out/eval/ablation/`, summary `docs/results.{md,png,json}` |
 | Logs | `~/RoboTUM/out/logs/` |
 | Real-rig calibration (board-free fit) | `~/RoboTUM/docs/calib_real_dk1.yaml` |
+| This vault (public mirror) | GitHub `muayad-chalabi/robotum-vault`: commit and push after editing notes |
 | Real data used for dry runs | `~/synthetic_views/data/dk1` (RoboTUM/test-dk1-cube-stacking-ar) |
 
 ## Pipeline commands (in order)
